@@ -2,5 +2,8 @@
 #include <stdlib.h>
 #include <time.h>
 //sddvc
-eeeccc
+eeeccc Se esta actualizando esta linea pera hacer un commit add . y luego
+un git commit --amend
+Esta linea es una practica simulando que se olvido agregar un cambio al 
+commit anterior
 sjdkkdkk
